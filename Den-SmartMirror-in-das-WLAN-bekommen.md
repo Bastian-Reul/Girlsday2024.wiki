@@ -1,0 +1,1 @@
+Sollte euer SmartMirror sich bei euch zuhause nicht automatisch ins WLAN eingewählt haben, ist irgendetwas schief gelaufen. Vll. habt ihr euch einfach bei den Zugangsdaten für das WLAN vertippt.
