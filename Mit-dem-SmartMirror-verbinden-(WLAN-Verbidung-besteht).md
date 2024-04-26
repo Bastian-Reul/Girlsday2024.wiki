@@ -1,0 +1,1 @@
+Um euch mit eurem SmartMirror zu verbinden, benötigt ihr das SSH-Tool [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
